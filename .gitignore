@@ -1,0 +1,10 @@
+node_modules
+dist
+.output
+.vinxi
+.vercel
+.nitro
+.tanstack
+*.local
+.DS_Store
+screenshots
